@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Silicium Orbis</title>
+    <meta name="description" content="Blog da Silicium Orbis com artigos sobre tecnologia, dicas, tutoriais e novidades do mundo tech. Fique por dentro das últimas tendências!">
+    <meta name="keywords" content="blog, tecnologia, dicas, tutoriais, novidades, tech, Silicium Orbis">
+    <meta name="author" content="Silicium Orbis">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://siliciumorbis.com/blog.html">
+    <meta property="og:title" content="Blog - Silicium Orbis">
+    <meta property="og:description" content="Artigos sobre tecnologia, dicas e tutoriais.">
+    <meta property="og:image" content="https://siliciumorbis.com/images/logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <img src="Logo.png" alt="Silicium Orbis" style="height: 40px; margin-right: 10px;">
+            </a>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">Sobre</a></li>
+                    <li><a href="products.html" class="nav-link">Produtos</a></li>
+                    <li><a href="services.html" class="nav-link">Serviços</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contato</a></li>
+                </ul>
+                
+                <a href="https://siliciumorbis.shop" class="btn-store" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 8px;">
+                        <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7ZM9 3V4H15V3H9ZM7 6V19H17V6H7Z"/>
+                        <path d="M9 8V17H11V8H9ZM13 8V17H15V8H13Z"/>
+                    </svg>
+                    IR PARA LOJA
+                </a>
+            </nav>
+            
+            <!-- Mobile Menu Toggle -->
+            <div class="nav-mobile">
+                <button class="menu-toggle" id="menuToggle">
+                    ☰
+                </button>
+                <div class="mobile-menu" id="mobileMenu">
+                    <ul class="mobile-menu-list">
+                        <li class="mobile-menu-item">
+                            <a href="index.html" class="mobile-menu-link">Home</a>
+                        </li>
+                        <li class="mobile-menu-item">
+                            <a href="about.html" class="mobile-menu-link">Sobre</a>
+                        </li>
+                        <li class="mobile-menu-item">
+                            <a href="products.html" class="mobile-menu-link">Produtos</a>
+                        </li>
+                        <li class="mobile-menu-item">
+                            <a href="services.html" class="mobile-menu-link">Serviços</a>
+                        </li>
+                        <li class="mobile-menu-item">
+                            <a href="blog.html" class="mobile-menu-link">Blog</a>
+                        </li>
+                        <li class="mobile-menu-item">
+                            <a href="contact.html" class="mobile-menu-link">Contato</a>
+                        </li>
+                        <li class="mobile-menu-item">
+                            <a href="https://siliciumorbis.shop" class="mobile-menu-link" target="_blank" rel="noopener">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="margin-right: 8px;">
+                                    <circle cx="9" cy="21" r="1"/>
+                                    <circle cx="20" cy="21" r="1"/>
+                                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                                </svg>
+                                Ir para Loja
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="min-height: 60vh; padding-top: 100px;">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="animate-fadeIn">Blog Silicium Orbis</h1>
+                <p class="slogan animate-fadeIn">Tecnologia, Dicas e Novidades</p>
+                <p class="animate-fadeIn">Fique por dentro das últimas tendências do mundo tech</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filtros de Categoria -->
+    <section class="section" id="blog-filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">Todos</button>
+                <button class="filter-btn" data-category="dicas">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                        <path d="M9 12l2 2 4-4"/>
+                        <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"/>
+                        <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"/>
+                        <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3"/>
+                        <path d="M12 21c0-1 1-3 3-3s3 2 3 3-1 3-3 3-3-2-3-3"/>
+                    </svg>
+                    Dicas
+                </button>
+                <button class="filter-btn" data-category="tutoriais">📚 Tutoriais</button>
+                <button class="filter-btn" data-category="novidades">🆕 Novidades</button>
+                <button class="filter-btn" data-category="reviews">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                        <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                    </svg>
+                    Reviews
+                </button>
+                <button class="filter-btn" data-category="hardware">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                        <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                    </svg>
+                    Hardware
+                </button>
+                <button class="filter-btn" data-category="software">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                        <line x1="8" y1="21" x2="16" y2="21"/>
+                        <line x1="12" y1="17" x2="12" y2="21"/>
+                    </svg>
+                    Software
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Posts em Destaque -->
+    <section class="section" id="featured-posts">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Posts em Destaque</h2>
+            <div class="grid grid-2">
+                <article class="card card-animated scroll-reveal-left featured-post">
+                    <div class="post-image">
+                        <img src="images/blog/rtx-4060-review.jpg" alt="Review RTX 4060" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        <div class="post-category">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                                <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                            </svg>
+                            Review
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h3>RTX 4060: Vale a Pena o Upgrade?</h3>
+                        <p class="post-excerpt">Análise completa da nova placa de vídeo da NVIDIA. Performance, preço e se vale a pena fazer o upgrade da sua GPU atual.</p>
+                        <div class="post-meta">
+                            <span class="post-date">15 de Janeiro, 2025</span>
+                            <span class="post-author">Por Davi Santos</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Ler Mais</a>
+                    </div>
+                </article>
+                
+                <article class="card card-animated scroll-reveal-right featured-post">
+                    <div class="post-image">
+                        <img src="images/blog/pc-gaming-setup.jpg" alt="Setup Gaming" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px;">
+                        <div class="post-category">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                                <path d="M9 12l2 2 4-4"/>
+                                <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"/>
+                                <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"/>
+                                <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3"/>
+                                <path d="M12 21c0-1 1-3 3-3s3 2 3 3-1 3-3 3-3-2-3-3"/>
+                            </svg>
+                            Dicas
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h3>Como Montar um PC Gamer por R$ 3.000</h3>
+                        <p class="post-excerpt">Guia completo para montar um PC gamer de entrada com excelente custo-benefício. Lista de componentes e dicas de montagem.</p>
+                        <div class="post-meta">
+                            <span class="post-date">12 de Janeiro, 2025</span>
+                            <span class="post-author">Por Davi Santos</span>
+                        </div>
+                        <a href="#" class="btn btn-primary">Ler Mais</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Posts Recentes -->
+    <section class="section" id="recent-posts">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Posts Recentes</h2>
+            <div class="grid grid-3">
+                <article class="card card-animated scroll-reveal blog-post" data-category="dicas">
+                    <div class="post-image">
+                        <img src="images/blog/ssd-vs-hdd.jpg" alt="SSD vs HDD" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px;">
+                        <div class="post-category">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                                <path d="M9 12l2 2 4-4"/>
+                                <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"/>
+                                <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"/>
+                                <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3"/>
+                                <path d="M12 21c0-1 1-3 3-3s3 2 3 3-1 3-3 3-3-2-3-3"/>
+                            </svg>
+                            Dicas
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h4>SSD vs HDD: Qual Escolher?</h4>
+                        <p class="post-excerpt">Comparação detalhada entre SSDs e HDs tradicionais. Vantagens, desvantagens e quando usar cada um.</p>
+                        <div class="post-meta">
+                            <span class="post-date">10 de Janeiro, 2025</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Ler Mais</a>
+                    </div>
+                </article>
+                
+                <article class="card card-animated scroll-reveal blog-post" data-category="tutoriais">
+                    <div class="post-image">
+                        <img src="images/blog/overclock-guide.jpg" alt="Guia Overclock" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px;">
+                        <div class="post-category">📚 Tutoriais</div>
+                    </div>
+                    <div class="post-content">
+                        <h4>Guia Completo de Overclock</h4>
+                        <p class="post-excerpt">Aprenda a fazer overclock seguro no seu processador e placa de vídeo. Passo a passo com dicas de segurança.</p>
+                        <div class="post-meta">
+                            <span class="post-date">8 de Janeiro, 2025</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Ler Mais</a>
+                    </div>
+                </article>
+                
+                <article class="card card-animated scroll-reveal blog-post" data-category="novidades">
+                    <div class="post-image">
+                        <img src="images/blog/ces-2025.jpg" alt="CES 2025" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px;">
+                        <div class="post-category">🆕 Novidades</div>
+                    </div>
+                    <div class="post-content">
+                        <h4>CES 2025: Principais Lançamentos</h4>
+                        <p class="post-excerpt">Confira os principais lançamentos de tecnologia da CES 2025. Processadores, GPUs e gadgets inovadores.</p>
+                        <div class="post-meta">
+                            <span class="post-date">5 de Janeiro, 2025</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Ler Mais</a>
+                    </div>
+                </article>
+                
+                <article class="card card-animated scroll-reveal blog-post" data-category="hardware">
+                    <div class="post-image">
+                        <img src="images/blog/ram-ddr5.jpg" alt="RAM DDR5" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px;">
+                        <div class="post-category">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                            Hardware
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h4>DDR5: Tudo que Você Precisa Saber</h4>
+                        <p class="post-excerpt">Entenda as diferenças entre DDR4 e DDR5, benefícios de performance e compatibilidade com processadores.</p>
+                        <div class="post-meta">
+                            <span class="post-date">3 de Janeiro, 2025</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Ler Mais</a>
+                    </div>
+                </article>
+                
+                <article class="card card-animated scroll-reveal blog-post" data-category="software">
+                    <div class="post-image">
+                        <img src="images/blog/windows-11-tips.jpg" alt="Windows 11" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px;">
+                        <div class="post-category">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                                <line x1="8" y1="21" x2="16" y2="21"/>
+                                <line x1="12" y1="17" x2="12" y2="21"/>
+                            </svg>
+                            Software
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h4>Windows 11: Dicas de Otimização</h4>
+                        <p class="post-excerpt">Dicas para otimizar o Windows 11 e melhorar a performance do seu computador. Configurações essenciais.</p>
+                        <div class="post-meta">
+                            <span class="post-date">1 de Janeiro, 2025</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Ler Mais</a>
+                    </div>
+                </article>
+                
+                <article class="card card-animated scroll-reveal blog-post" data-category="reviews">
+                    <div class="post-image">
+                        <img src="images/blog/teclado-mecanico.jpg" alt="Teclado Mecânico" style="width: 100%; height: 150px; object-fit: cover; border-radius: 8px;">
+                        <div class="post-category">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                                <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                            </svg>
+                            Review
+                        </div>
+                    </div>
+                    <div class="post-content">
+                        <h4>Melhores Teclados Mecânicos 2025</h4>
+                        <p class="post-excerpt">Review dos melhores teclados mecânicos do mercado. Switches, construção e custo-benefício analisados.</p>
+                        <div class="post-meta">
+                            <span class="post-date">28 de Dezembro, 2024</span>
+                        </div>
+                        <a href="#" class="btn btn-secondary">Ler Mais</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section" id="newsletter">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title scroll-reveal">Fique Por Dentro das Novidades</h2>
+                <p class="scroll-reveal">Receba nossos artigos e dicas de tecnologia diretamente no seu e-mail.</p>
+                <form class="newsletter-form scroll-reveal" id="newsletterForm">
+                    <div class="form-group" style="max-width: 400px; margin: 0 auto;">
+                        <input type="email" class="form-input" placeholder="Seu melhor e-mail" required>
+                        <button type="submit" class="btn btn-primary">Inscrever-se</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categorias -->
+    <section class="section" id="categories">
+        <div class="container">
+            <h2 class="section-title scroll-reveal">Categorias</h2>
+            <div class="grid grid-3">
+                <div class="card card-animated scroll-reveal text-center">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 12l2 2 4-4"/>
+                            <path d="M21 12c-1 0-3-1-3-3s2-3 3-3 3 1 3 3-2 3-3 3"/>
+                            <path d="M3 12c1 0 3-1 3-3s-2-3-3-3-3 1-3 3 2 3 3 3"/>
+                            <path d="M12 3c0 1-1 3-3 3s-3-2-3-3 1-3 3-3 3 2 3 3"/>
+                            <path d="M12 21c0-1 1-3 3-3s3 2 3 3-1 3-3 3-3-2-3-3"/>
+                        </svg>
+                    </div>
+                    <h4>Dicas</h4>
+                    <p>Dicas práticas para otimizar seu computador e melhorar sua experiência com tecnologia.</p>
+                    <a href="#" class="btn btn-secondary">Ver Posts</a>
+                </div>
+                
+                <div class="card card-animated scroll-reveal text-center">
+                    <div class="card-icon">📚</div>
+                    <h4>Tutoriais</h4>
+                    <p>Guias passo a passo para configurar, instalar e usar diferentes tecnologias.</p>
+                    <a href="#" class="btn btn-secondary">Ver Posts</a>
+                </div>
+                
+                <div class="card card-animated scroll-reveal text-center">
+                    <div class="card-icon">🆕</div>
+                    <h4>Novidades</h4>
+                    <p>As últimas notícias e lançamentos do mundo da tecnologia e inovação.</p>
+                    <a href="#" class="btn btn-secondary">Ver Posts</a>
+                </div>
+                
+                <div class="card card-animated scroll-reveal text-center">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+                        </svg>
+                    </div>
+                    <h4>Reviews</h4>
+                    <p>Análises detalhadas de produtos, componentes e equipamentos de tecnologia.</p>
+                    <a href="#" class="btn btn-secondary">Ver Posts</a>
+                </div>
+                
+                <div class="card card-animated scroll-reveal text-center">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+                        </svg>
+                    </div>
+                    <h4>Hardware</h4>
+                    <p>Tudo sobre componentes, montagem e configuração de hardware.</p>
+                    <a href="#" class="btn btn-secondary">Ver Posts</a>
+                </div>
+                
+                <div class="card card-animated scroll-reveal text-center">
+                    <div class="card-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h4>Software</h4>
+                    <p>Dicas sobre sistemas operacionais, programas e aplicativos.</p>
+                    <a href="#" class="btn btn-secondary">Ver Posts</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section" id="cta">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="scroll-reveal">Precisa de Ajuda Técnica?</h2>
+                <p class="scroll-reveal">Nossa equipe está pronta para resolver qualquer dúvida ou problema tecnológico.</p>
+                <div class="hero-buttons scroll-reveal">
+                    <a href="contact.html" class="btn btn-primary">Fale Conosco</a>
+                    <a href="services.html" class="btn btn-secondary">Nossos Serviços</a>
+                    <a href="https://siliciumorbis.shop" class="btn btn-primary" target="_blank" rel="noopener">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px;">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                        </svg>
+                        Ir para Loja
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Silicium Orbis</h3>
+                    <p>O Mundo da Tecnologia em Suas Mãos</p>
+                    <p>Mundus Technologiae in Manibus Tuīs</p>
+                    <p>Fundada em 2025 por Davi Santos</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="about.html">Sobre Nós</a></li>
+                        <li><a href="products.html">Produtos</a></li>
+                        <li><a href="services.html">Serviços</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contato</a></li>
+                        <li><a href="recruitment.html">Recrutamento</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Blog</h4>
+                    <ul style="list-style: none; padding: 0;">
+                        <li><a href="#">Dicas</a></li>
+                        <li><a href="#">Tutoriais</a></li>
+                        <li><a href="#">Novidades</a></li>
+                        <li><a href="#">Reviews</a></li>
+                        <li><a href="#">Hardware</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; vertical-align: middle;">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        contato@siliciumorbis.com
+                    </p>
+                    <p>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; vertical-align: middle;">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        (12) 99650-0827
+                    </p>
+                    <p>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; vertical-align: middle;">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        Canaã dos Carajás - PA
+                    </p>
+                    <p>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 8px; vertical-align: middle;">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <a href="https://siliciumorbis.shop" target="_blank" rel="noopener">siliciumorbis.shop</a>
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/SiliciumOrbis" class="social-link" target="_blank" rel="noopener" title="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163C15.204 2.163 15.584 2.175 16.85 2.233C18.105 2.29 18.92 2.49 19.61 2.8C20.35 3.13 20.95 3.54 21.55 4.14C22.15 4.74 22.56 5.34 22.89 6.08C23.2 6.77 23.4 7.58 23.46 8.84C23.52 10.11 23.53 10.49 23.53 13.69C23.53 16.89 23.52 17.27 23.46 18.54C23.4 19.8 23.2 20.61 22.89 21.3C22.56 22.04 22.15 22.64 21.55 23.24C20.95 23.84 20.35 24.25 19.61 24.58C18.92 24.89 18.11 25.09 16.85 25.15C15.58 25.21 15.2 25.22 12 25.22C8.8 25.22 8.42 25.21 7.15 25.15C5.89 25.09 5.08 24.89 4.39 24.58C3.65 24.25 3.05 23.84 2.45 23.24C1.85 22.64 1.44 22.04 1.11 21.3C0.8 20.61 0.6 19.8 0.54 18.54C0.48 17.27 0.47 16.89 0.47 13.69C0.47 10.49 0.48 10.11 0.54 8.84C0.6 7.58 0.8 6.77 1.11 6.08C1.44 5.34 1.85 4.74 2.45 4.14C3.05 3.54 3.65 3.13 4.39 2.8C5.08 2.49 5.89 2.29 7.15 2.233C8.42 2.175 8.8 2.163 12 2.163ZM12 0C8.74 0 8.33 0.01 7.05 0.07C5.78 0.13 4.9 0.33 4.14 0.67C3.35 1.02 2.68 1.5 2.01 2.17C1.34 2.84 0.86 3.51 0.51 4.3C0.17 5.06 -0.03 5.94 0.01 7.21C0.07 8.49 0.08 8.9 0.08 12.16C0.08 15.42 0.07 15.83 0.01 17.11C-0.03 18.38 0.17 19.26 0.51 20.02C0.86 20.81 1.34 21.48 2.01 22.15C2.68 22.82 3.35 23.3 4.14 23.65C4.9 23.99 5.78 24.19 7.05 24.25C8.33 24.31 8.74 24.32 12 24.32C15.26 24.32 15.67 24.31 16.95 24.25C18.22 24.19 19.1 23.99 19.86 23.65C20.65 23.3 21.32 22.82 21.99 22.15C22.66 21.48 23.14 20.81 23.49 20.02C23.83 19.26 24.03 18.38 23.99 17.11C23.93 15.83 23.92 15.42 23.92 12.16C23.92 8.9 23.93 8.49 23.99 7.21C24.03 5.94 23.83 5.06 23.49 4.3C23.14 3.51 22.66 2.84 21.99 2.17C21.32 1.5 20.65 1.02 19.86 0.67C19.1 0.33 18.22 0.13 16.95 0.07C15.67 0.01 15.26 0 12 0ZM12 5.84C8.6 5.84 5.84 8.6 5.84 12C5.84 15.4 8.6 18.16 12 18.16C15.4 18.16 18.16 15.4 18.16 12C18.16 8.6 15.4 5.84 12 5.84ZM12 15.99C9.79 15.99 8.01 14.21 8.01 12C8.01 9.79 9.79 8.01 12 8.01C14.21 8.01 15.99 9.79 15.99 12C15.99 14.21 14.21 15.99 12 15.99ZM19.85 5.59C19.85 6.37 19.22 7 18.44 7C17.66 7 17.03 6.37 17.03 5.59C17.03 4.81 17.66 4.18 18.44 4.18C19.22 4.18 19.85 4.81 19.85 5.59Z"/>
+                            </svg>
+                        </a>
+                        <a href="https://x.com/SiliciumOrbis" class="social-link" target="_blank" rel="noopener" title="Twitter/X">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25H21.57L14.232 10.51L22.5 21.75H15.738L10.932 15.258L5.532 21.75H2.202L10.002 12.915L2.25 2.25H9.258L13.542 8.25L18.244 2.25ZM17.082 19.77H18.916L7.084 4.126H5.168L17.082 19.77Z"/>
+                            </svg>
+                        </a>
+                        <a href="https://br.linkedin.com/company/SiliciumOrbis" class="social-link" target="_blank" rel="noopener" title="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452H16.893V14.883C16.893 13.555 16.866 11.846 15.041 11.846C13.188 11.846 12.905 13.291 12.905 14.785V20.452H9.351V9H12.765V10.561H12.811C13.288 9.661 14.448 8.711 16.181 8.711C19.782 8.711 20.448 11.081 20.448 14.166V20.452H20.447ZM5.337 7.433C4.193 7.433 3.274 6.507 3.274 5.366C3.274 4.224 4.194 3.299 5.337 3.299C6.477 3.299 7.401 4.224 7.401 5.366C7.401 6.507 6.476 7.433 5.337 7.433ZM7.119 20.452H3.555V9H7.119V20.452ZM22.225 0H1.771C0.792 0 0 0.774 0 1.729V22.271C0 23.227 0.792 24 1.771 24H22.222C23.2 24 24 23.227 24 22.271V1.729C24 0.774 23.2 0 22.222 0H22.225Z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Silicium Orbis. Todos os direitos reservados. | <a href="https://siliciumorbis.com">siliciumorbis.com</a> | <a href="terms.html">Termos de Uso</a> | <a href="privacy.html">Política de Privacidade</a></p>
+                <p style="margin-top: 1rem; font-size: 0.9rem; color: var(--text-muted);">Criado e feito com ❤️ por <a href="https://vitasepteme.github.io/davisilva/" target="_blank" rel="noopener" style="color: var(--primary-color);">Davi Silva</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 15l-6-6-6 6"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/forms.js"></script>
+    <script>
+        // Filtros do Blog
+        document.addEventListener('DOMContentLoaded', function() {
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            const blogPosts = document.querySelectorAll('.blog-post');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remover classe active de todos os botões
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Adicionar classe active ao botão clicado
+                    this.classList.add('active');
+                    
+                    // Obter categoria do filtro
+                    const category = this.dataset.category;
+                    
+                    // Filtrar posts
+                    blogPosts.forEach(post => {
+                        if (category === 'all' || post.dataset.category === category) {
+                            post.style.display = 'block';
+                            post.classList.add('animate-fadeIn');
+                        } else {
+                            post.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
